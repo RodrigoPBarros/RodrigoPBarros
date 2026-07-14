@@ -18,16 +18,6 @@ Aqui estão as ferramentas e linguagens com as quais tenho praticado e construí
 
 ---
 
-### 📈 Atividade no GitHub
-
-Como o gerador de estatísticas externo costuma ficar instável, aqui está o meu gráfico oficial de contribuições diretamente do GitHub:
-
-<p align="center">
-  <img src="https://graph.idv.tw/gh/RodrigoPBarros" alt="Gráfico de Contribuições" />
-</p>
-
----
-
 ### 🌐 Conecte-se Comigo
 
-* **Meu Portfólio:** [rodrigopbarros.github.io/portfolio-v2/](https://rodrigopbarros.github.io/portfolio-v2/)
+* 💼 **Meu Portfólio:** [rodrigopbarros.github.io/portfolio-v2/](https://rodrigopbarros.github.io/portfolio-v2/)
