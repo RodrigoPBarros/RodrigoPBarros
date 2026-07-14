@@ -21,8 +21,8 @@ Aqui estão as ferramentas e linguagens com as quais tenho praticado e construí
 ### 📊 Estatísticas de Contribuições
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RodrigoPBarros&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatisticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoPBarros&layout=compact&langs_count=7&theme=dark" alt="Linguagens mais usadas" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RodrigoPBarros&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatisticas do GitHub" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoPBarros&layout=compact&langs_count=7&theme=dark" alt="Linguagens mais usadas" />
 </p>
 
 ---
