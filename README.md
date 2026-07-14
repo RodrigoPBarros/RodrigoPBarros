@@ -4,8 +4,8 @@
   <p><code>[ front-end developer // web designer in progress ]</code></p>
   
   <p>
-    <img src="https://img.shields.io/badge/status-active_learning-222222?style=flat-square" alt="Status">
-    <img src="https://img.shields.io/badge/location-alagoas_br-222222?style=flat-square" alt="Local">
+    <img src="[https://img.shields.io/badge/status-active_learning-222222?style=flat-square](https://img.shields.io/badge/status-active_learning-222222?style=flat-square)" alt="Status">
+    <img src="[https://img.shields.io/badge/location-alagoas_br-222222?style=flat-square](https://img.shields.io/badge/location-alagoas_br-222222?style=flat-square)" alt="Local">
   </p>
 </div>
 
@@ -20,8 +20,6 @@ Desenvolvedor front-end focado na trindade da web: **HTML, CSS e JavaScript**, a
 
 ### // stack_e_ferramentas
 
-```html
-<!-- Badges em preto fosco para manter o visual limpo -->
 <div align="left">
   <img src="[https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white)" alt="HTML5" />
   <img src="[https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white)" alt="CSS3" />
