@@ -1,4 +1,4 @@
-# Olá! Eu sou o Rodrigo Barros 👋
+# Olá! Eu sou o Rodrigo 
 
 Sou desenvolvedor front-end em constante evolução. Meu foco principal está em criar interfaces web limpas, funcionais e interativas utilizando **HTML, CSS e JavaScript**, além de dar meus primeiros passos com automação e lógica usando **Python**.
 
